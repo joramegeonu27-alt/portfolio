@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06111c">
+  <meta name="description" content="Joram Egeonu — software developer building thoughtful digital experiences through engineering, design and curiosity.">
+  <title>Joram Egeonu — Software Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r155/three.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="js/three-scene.js"></script>
+  <script defer src="js/site.js"></script>
+</head>
+<body>
+  <div class="site-backdrop" aria-hidden="true"></div>
+  <div id="three-stage" aria-hidden="true"></div>
+  <div class="moving-light-field" aria-hidden="true">
+    <span class="light-beam beam-one"></span>
+    <span class="light-beam beam-two"></span>
+    <span class="light-beam beam-three"></span>
+  </div>
+  <div class="ambient-vignette" aria-hidden="true"></div>
+  <div class="pointer-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Joram Egeonu home">
+      <span class="brand-mark">J<span>.</span></span>
+      <span class="brand-caption">DIGITAL CRAFT <i> / </i> ENGINEERING</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link is-active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Expertise</a>
+      <a class="nav-link" href="#work">Selected work</a>
+      <a class="nav-link" href="#journey">Journey</a>
+    </nav>
+
+    <a class="header-contact" href="#contact">Contact Me <span>↗</span></a>
+  </header>
+
+  <main>
+    <!-- HERO: professional introduction on the left, personal profile on the right. -->
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow hero-eyebrow reveal-up">
+          <span class="eyebrow-pulse"></span>
+          <span>SOFTWARE DEVELOPMENT</span>
+          <span class="eyebrow-divider">/</span>
+          <span>CREATIVE ENGINEERING</span>
+        </div>
+
+        <p class="hero-pretitle reveal-up">BUILD WITH INTENTION. DESIGN WITH PURPOSE.</p>
+        <h1 class="hero-title">
+          <span class="hero-title-line">Thoughtful</span>
+          <span class="hero-title-line title-highlight">code<span class="title-period">.</span></span>
+          <span class="hero-title-line title-third">Distinctive experiences.</span>
+        </h1>
+
+        <p class="hero-description reveal-up">
+          I build across the stack, blending practical engineering with considered visual design.
+          I care about how things work, how they feel, and the details that make digital products memorable.
+        </p>
+
+        <div class="hero-actions reveal-up">
+          <a class="button button-primary magnetic" href="#work">
+            <span>Explore selected work</span><span class="button-arrow">↗</span>
+          </a>
+          <a class="button button-glass magnetic" href="#contact">
+            <span>Start a conversation</span><span class="button-arrow">↗</span>
+          </a>
+        </div>
+
+        <div class="hero-foot reveal-up">
+          <div class="availability-pill">
+            <span class="availability-dot"></span>
+            <span>Curious by nature. Building every day.</span>
+          </div>
+          <span class="hero-index">01 <i>/</i> 05</span>
+        </div>
+
+        <div class="hero-side-note" aria-hidden="true">CRAFT <span>—</span> LOGIC <span>—</span> IMPACT</div>
+      </div>
+
+      <aside class="hero-profile reveal-profile" aria-label="Joram Egeonu profile">
+        <div class="portrait-wrap">
+          <div class="portrait-orbit orbit-a"></div>
+          <div class="portrait-orbit orbit-b"></div>
+          <div class="portrait-glow"></div>
+          <div class="portrait-card">
+            <img src="assets/images/joram-profile.jpg" alt="Portrait of Joram Egeonu" fetchpriority="high">
+            <div class="portrait-topline"><span>PROFILE / 001</span><span>NG</span></div>
+            <div class="portrait-bottom-shade"></div>
+            <div class="portrait-corner portrait-corner-tl"></div>
+            <div class="portrait-corner portrait-corner-br"></div>
+          </div>
+          <div class="portrait-floating-tag tag-top"><span class="tag-spark">✳</span> DIGITAL THINKER</div>
+          <div class="portrait-floating-tag tag-bottom"><span class="tag-dot"></span> ALWAYS EVOLVING</div>
+        </div>
+
+        <div class="profile-glass glass-panel">
+          <div class="profile-name-row">
+            <div>
+              <span class="profile-kicker">THE PERSON BEHIND THE BUILD</span>
+              <h2>JORAM EGEONU<span>.</span></h2>
+            </div>
+            <span class="profile-number">JE — 01</span>
+          </div>
+          <p class="profile-bio">
+            Developer focused on thoughtful web experiences, strong foundations and the engineering behind the interface.
+          </p>
+          <div class="profile-stack-label">CURRENT TOOLKIT</div>
+          <div class="tech-stack" aria-label="Technology toolkit">
+            <span>Go</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Python</span><span>REST APIs</span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="hero-bottom-rule" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section-shell content-section about-section" id="about">
+      <div class="section-heading reveal-up">
+        <div class="section-label"><span>01</span><i></i> THE APPROACH</div>
+        <p class="section-overline">A LITTLE CONTEXT, A LOT OF CURIOSITY</p>
+        <h2>Good software starts<br>with <span class="text-gradient">good thinking.</span></h2>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-lead glass-panel reveal-up">
+          <span class="card-index">A / THE MINDSET</span>
+          <p class="about-statement">I’m interested in the space where <span>logic meets experience.</span></p>
+          <div class="about-underline"></div>
+          <p class="about-lead-note">Not just making things work — making them feel considered, clear and genuinely useful.</p>
+        </div>
+
+        <div class="about-copy reveal-up">
+          <p class="about-copy-large">
+            My development journey is driven by curiosity and a desire to understand the whole system — from the first idea to the final interaction.
+          </p>
+          <p>
+            I enjoy breaking problems down, learning the fundamentals properly and turning what I learn into real projects. I move between backend logic and frontend presentation, always looking for a cleaner way to build and a better way to communicate an idea.
+          </p>
+          <p>
+            I value steady improvement, thoughtful decisions and the small details that give a digital product its character.
+          </p>
+          <a class="inline-link" href="#journey">A little more about my journey <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="principles-grid">
+        <article class="principle-card glass-panel reveal-up">
+          <span class="principle-number">01 / CLARITY</span>
+          <div class="principle-symbol">⌁</div>
+          <h3>Understand first.</h3>
+          <p>Start with the problem, understand the constraints, then choose a solution that makes sense.</p>
+        </article>
+        <article class="principle-card glass-panel reveal-up">
+          <span class="principle-number">02 / CRAFT</span>
+          <div class="principle-symbol">◇</div>
+          <h3>Care about the details.</h3>
+          <p>Readable code, considered interfaces and interactions that feel natural instead of forced.</p>
+        </article>
+        <article class="principle-card glass-panel reveal-up">
+          <span class="principle-number">03 / GROWTH</span>
+          <div class="principle-symbol">↗</div>
+          <h3>Keep evolving.</h3>
+          <p>Learn continuously, test assumptions and let every project make the next one better.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section class="section-shell content-section skills-section" id="skills">
+      <div class="section-heading reveal-up">
+        <div class="section-label"><span>02</span><i></i> THE TOOLKIT</div>
+        <p class="section-overline">TECHNOLOGY IS A MEANS, NOT THE FINISH LINE</p>
+        <h2>Building blocks for<br><span class="text-gradient">better ideas.</span></h2>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skills-intro reveal-up">
+          <p>My toolkit keeps growing as I build, experiment and strengthen the fundamentals. These are the technologies and areas I currently work with and explore.</p>
+          <div class="skills-note glass-panel">
+            <span class="note-icon">✳</span>
+            <div><strong>Learning in public.</strong><span>Every tool here is part of an ongoing process of practice and improvement.</span></div>
+          </div>
+        </div>
+
+        <div class="skill-groups">
+          <article class="skill-group glass-panel reveal-up">
+            <div class="skill-group-head"><span>01</span><h3>Frontend experience</h3><span class="skill-group-mark">↗</span></div>
+            <p>Interfaces, structure, responsive layouts and interaction.</p>
+            <div class="skill-pills"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive UI</span></div>
+          </article>
+          <article class="skill-group glass-panel reveal-up">
+            <div class="skill-group-head"><span>02</span><h3>Backend foundations</h3><span class="skill-group-mark">↗</span></div>
+            <p>Application logic, data flow, APIs and server-side development.</p>
+            <div class="skill-pills"><span>Go</span><span>Python</span><span>REST APIs</span><span>JSON</span></div>
+          </article>
+          <article class="skill-group glass-panel reveal-up">
+            <div class="skill-group-head"><span>03</span><h3>Tools & workflow</h3><span class="skill-group-mark">↗</span></div>
+            <p>Version control, debugging and the everyday developer workflow.</p>
+            <div class="skill-pills"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Terminal</span></div>
+          </article>
+          <article class="skill-group glass-panel reveal-up">
+            <div class="skill-group-head"><span>04</span><h3>Motion & experience</h3><span class="skill-group-mark">↗</span></div>
+            <p>Exploring motion systems and more expressive digital environments.</p>
+            <div class="skill-pills"><span>GSAP</span><span>Three.js</span><span>Motion design</span><span>Glass UI</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="section-shell content-section work-section" id="work">
+      <div class="section-heading work-heading reveal-up">
+        <div class="section-label"><span>03</span><i></i> SELECTED WORK</div>
+        <p class="section-overline">A PROJECT BUILT FROM AN IDEA</p>
+        <h2>Turning concepts<br>into <span class="text-gradient">experiences.</span></h2>
+      </div>
+
+      <article class="featured-project glass-panel reveal-up">
+        <div class="project-image-wrap">
+          <img src="assets/images/velocity-supercar.jpg" alt="Dark luxury supercar driving on a road at dusk" loading="lazy">
+          <div class="project-image-overlay"></div>
+          <div class="project-image-top"><span>FEATURED PROJECT</span><span>2026 / 001</span></div>
+          <div class="velocity-wordmark">VÉLOCITY<span>®</span></div>
+          <div class="project-image-bottom"><span>ENGINEERED TO BE REMEMBERED.</span><span>01 — 01</span></div>
+          <div class="project-image-glow"></div>
+        </div>
+
+        <div class="project-content">
+          <div class="project-meta"><span>GO / WEB APPLICATION</span><span class="project-status"><i></i> LIVE PROJECT</span></div>
+          <h3>VÉLOCITY</h3>
+          <p class="project-subtitle">A more considered way to explore the automobile.</p>
+          <p class="project-description">
+            A cinematic automotive discovery platform built around the experience of finding, understanding and comparing vehicles. VÉLOCITY brings vehicle data, discovery tools and a distinctive visual identity into one cohesive product.
+          </p>
+          <div class="project-tech"><span>Go</span><span>JavaScript</span><span>HTML & CSS</span><span>REST APIs</span></div>
+          <div class="project-links">
+            <a class="button button-primary" href="https://velocity-l7mdp3wsk-joram4.vercel.app/cars" target="_blank" rel="noopener noreferrer">Explore live project <span>↗</span></a>
+            <a class="inline-link" href="https://github.com/joramegeonu27-alt/velocity" target="_blank" rel="noopener noreferrer">View source code <span>↗</span></a>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section-shell content-section journey-section" id="journey">
+      <div class="section-heading reveal-up">
+        <div class="section-label"><span>04</span><i></i> THE JOURNEY</div>
+        <p class="section-overline">PROGRESS OVER PERFECTION</p>
+        <h2>Every build is<br><span class="text-gradient">another step forward.</span></h2>
+      </div>
+
+      <div class="journey-timeline">
+        <div class="timeline-track"><span></span></div>
+        <article class="journey-row reveal-up">
+          <div class="journey-count">PHASE 01</div>
+          <div class="journey-marker"><i></i></div>
+          <div class="journey-copy"><h3>Build the foundations.</h3><p>Strengthening programming fundamentals, problem-solving and the mental models behind reliable software.</p></div>
+          <span class="journey-aside">LEARN</span>
+        </article>
+        <article class="journey-row reveal-up">
+          <div class="journey-count">PHASE 02</div>
+          <div class="journey-marker"><i></i></div>
+          <div class="journey-copy"><h3>Turn learning into products.</h3><p>Applying new knowledge through complete projects — connecting interfaces, backend logic, APIs and real user needs.</p></div>
+          <span class="journey-aside">BUILD</span>
+        </article>
+        <article class="journey-row reveal-up">
+          <div class="journey-count">PHASE 03</div>
+          <div class="journey-marker"><i></i></div>
+          <div class="journey-copy"><h3>Engineer with intention.</h3><p>Going deeper into architecture, quality and the decisions that make applications dependable and delightful to use.</p></div>
+          <span class="journey-aside">EVOLVE</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section-shell contact-section" id="contact">
+      <div class="contact-orbit" aria-hidden="true"></div>
+      <div class="contact-card glass-panel reveal-up">
+        <div class="section-label"><span>05</span><i></i> OPEN THE CONVERSATION</div>
+        <p class="section-overline">GOOD THINGS START WITH A HELLO</p>
+        <h2>Have an idea?<br><span class="text-gradient">Let's give it form.</span></h2>
+        <p class="contact-description">Whether it's a project, an opportunity or an interesting problem to solve, I'm always glad to connect with people who care about building meaningful things.</p>
+        <a class="button button-primary contact-button" href="mailto:joramegeonu27@gmail.com">Email Me <span>↗</span></a>
+        <div class="contact-methods" aria-label="Direct contact details">
+          <a class="contact-method" href="tel:+2349064687622">
+            <span class="contact-method-label">PHONE / 01</span>
+            <strong>09064687622</strong>
+            <span class="contact-method-action">Call this number ↗</span>
+          </a>
+          <a class="contact-method" href="tel:+2348054898272">
+            <span class="contact-method-label">PHONE / 02</span>
+            <strong>08054898272</strong>
+            <span class="contact-method-action">Call this number ↗</span>
+          </a>
+          <a class="contact-method contact-method-email" href="mailto:joramegeonu27@gmail.com">
+            <span class="contact-method-label">EMAIL</span>
+            <strong>joramegeonu27@gmail.com</strong>
+            <span class="contact-method-action">Send an email ↗</span>
+          </a>
+        </div>
+        <div class="contact-bottom">
+          <span>BASED IN NIGERIA · OPEN TO GOOD COLLABORATIONS</span>
+          <div class="contact-socials">
+            <a href="https://github.com/joramegeonu27-alt" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="footer-brand" href="#home">J<span>.</span></a>
+    <p>Thoughtfully built by Joram Egeonu.</p>
+    <span>© <span id="current-year"></span> / ALL RIGHTS RESERVED</span>
+    <a class="back-to-top" href="#home" aria-label="Back to top">↑</a>
+  </footer>
+</body>
+</html>
